@@ -5,3 +5,4 @@ venv/
 .DS_Store
 output.json
 output.csv
+.git-credentials
